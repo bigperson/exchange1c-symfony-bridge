@@ -18,16 +18,21 @@ use Symfony\Component\EventDispatcher\EventDispatcher;
  */
 class SymfonyEventDispatcherTest extends TestCase
 {
-    public function testDispatch()
+    public function testDispatch(): void
     {
         $symfonyDispatcher = new EventDispatcher();
-        $symfonyDispatcher->addListener('test event', function () {
-        });
         $bridgeDispatcher = new SymfonyEventDispatcher($symfonyDispatcher);
         $event = $this->createMock(EventInterface::class);
         $event->method('getName')
             ->willReturn('test event');
 
-        $this->assertNull($bridgeDispatcher->dispatch($event));
+        $received = [];
+        $symfonyDispatcher->addListener('test event', function (EventInterface $event) use (&$received): void {
+            $received[] = $event;
+        });
+
+        $bridgeDispatcher->dispatch($event);
+
+        $this->assertSame([$event], $received);
     }
 }

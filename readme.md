@@ -2,11 +2,16 @@
 ![Packagist](https://img.shields.io/packagist/l/bigperson/exchange1c.svg?style=flat-square)
 [![Packagist](https://img.shields.io/packagist/dt/bigperson/exchange1c-symfony-bridge.svg?style=flat-square)](https://packagist.org/packages/bigperson/exchange1c-symfony-bridge)
 [![Packagist](https://img.shields.io/packagist/v/bigperson/exchange1c-symfony-bridge.svg?style=flat-square)](https://packagist.org/packages/bigperson/exchange1c-symfony-bridge)
-[![Travis (.org)](https://img.shields.io/travis/bigperson/exchange1c-symfony-bridge.svg?style=flat-square)](https://travis-ci.org/bigperson/exchange1c-symfony-bridge)
+[![Tests](https://github.com/bigperson/exchange1c-symfony-bridge/actions/workflows/tests.yml/badge.svg)](https://github.com/bigperson/exchange1c-symfony-bridge/actions/workflows/tests.yml)
 [![Codecov](https://img.shields.io/codecov/c/github/bigperson/exchange1c-symfony-bridge.svg?style=flat-square)](https://codecov.io/gh/bigperson/exchange1c-symfony-bridge)
 [![StyleCI](https://github.styleci.io/repos/154305376/shield?branch=master)](https://github.styleci.io/repos/154305376)
 
 Простой адаптер для использования пакета symfony/event-dispatcher вместе с пакетом https://github.com/bigperson/exchange1c
+
+## Требования
+
+- PHP 8.1 или новее.
+- `symfony/event-dispatcher` — `^6.4 || ^7.4`. Для Symfony 7.4 нужен PHP 8.2 или новее.
 
 ## Установка
 ```
